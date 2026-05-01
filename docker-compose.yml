@@ -1,0 +1,24 @@
+services:
+  ctfd:
+    image: ctfd/ctfd:latest
+    ports:
+      - "8001:8000"
+    environment:
+      - SECRET_KEY=test-secret-key-do-not-use-in-prod
+      - DATABASE_URL=sqlite:////var/ctfd/ctfd.db
+      - LOG_FOLDER=/var/log/CTFd
+      - UPLOAD_FOLDER=/var/uploads
+      - WORKERS=1
+    volumes:
+      - ctfd_uploads:/var/uploads
+      - ctfd_db:/var/ctfd
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+volumes:
+  ctfd_uploads:
+  ctfd_db:
