@@ -121,6 +121,7 @@ This is a sample challenge description...
 ---
 
 _Scraped from https://ctf.example.com_
+```
 
 ## TODOs
 
@@ -140,4 +141,3 @@ _Scraped from https://ctf.example.com_
 - [ ] **Export formats**: Support exporting to PDF, JSON, or other formats
 - [ ] **Challenge hints**: Scrape and include hint information when available
 - [ ] **Docker containerization**: Package the tool itself as a Docker container for easy deployment
-```
