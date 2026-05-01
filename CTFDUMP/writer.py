@@ -9,7 +9,7 @@ from CTFDUMP.models.challenge import Challenge
 
 logger = logging.getLogger(__name__)
 
-_TEMPLATES_DIR = Path(__file__).parent.parent / "templates"
+_TEMPLATES_DIR = Path(__file__).parent / "templates"
 
 
 def sanitize_name(name: str) -> str:
@@ -37,7 +37,7 @@ def _unique_dir(base: Path) -> Path:
 
 def _render_readme(challenge: Challenge, base_url: str) -> str:
     env = Environment(loader=FileSystemLoader(str(_TEMPLATES_DIR)), autoescape=False)
-    template = env.get_template("challenge_readme.md.j2")
+    template = env.get_template("challenge_readme.j2")
     return template.render(challenge=challenge, base_url=base_url)
 
 
