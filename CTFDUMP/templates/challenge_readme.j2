@@ -1,0 +1,25 @@
+# {{ challenge.name }}
+
+**Category:** {{ challenge.category }}
+**Points:** {{ challenge.value }}
+**Difficulty:** {{ challenge.difficulty if challenge.difficulty else "Not specified" }}
+**Solves:** {{ challenge.solves }}
+
+## Description
+
+
+{{ challenge.description }}
+{% if challenge.connection_info %}
+
+## Connection Info
+{{ challenge.connection_info }}
+{% endif %}
+{% if challenge.files %}
+
+## Files
+
+{% for f in challenge.files %}- `files/{{ f.name }}`
+{% endfor %}{% endif %}
+
+---
+*Scraped from {{ base_url }}*
