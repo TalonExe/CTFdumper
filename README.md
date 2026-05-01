@@ -121,4 +121,23 @@ This is a sample challenge description...
 ---
 
 _Scraped from https://ctf.example.com_
+
+## TODOs
+
+### High Priority
+
+- [ ] **Dynamic output naming**: Change default output folder from `output/` to use the CTF name (extract from CTFd instance title)
+- [ ] **Progress reporting**: Add progress bars and better status updates during scraping
+
+### Medium Priority
+
+- [ ] **Rate limiting**: Respect CTFd API rate limits to avoid being blocked
+- [ ] **Incremental updates**: Only download new/changed challenges instead of full scrape
+
+### Future Features
+
+- [ ] **Write-up integration**: Link to personal write-ups or auto-create write-up templates
+- [ ] **Export formats**: Support exporting to PDF, JSON, or other formats
+- [ ] **Challenge hints**: Scrape and include hint information when available
+- [ ] **Docker containerization**: Package the tool itself as a Docker container for easy deployment
 ```
