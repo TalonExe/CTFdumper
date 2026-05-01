@@ -46,3 +46,7 @@ def run(
         )
 
     typer.echo(f"Done. {len(challenges)} challenges written to {output}/")
+
+
+if __name__ == "__main__":
+    app()
